@@ -1,10 +1,8 @@
-# Overlay Permission
+# Lumen Android app
 
-A minimal Android app that opens the system settings page where the user can
-grant or revoke this app's “Display over other apps” permission. Android
-requires the user to grant this special access in Settings; the app cannot
-enable it silently.
+The app project is in `project.zip`. It requests the Android “Display over
+other apps” access when the floating panel is first launched. After access is
+granted in Settings, the app automatically starts the panel when you return.
 
-Build a debug APK with `gradle assembleDebug`. The APK is written to
-`app/build/outputs/apk/debug/app-debug.apk`. A prebuilt debug APK is also
-included at `artifacts/overlay-permission-debug.apk`.
+The GitHub Actions workflow in `.github/workflows/build.yml` builds the debug
+APK and uploads it as the `apk` workflow artifact.
